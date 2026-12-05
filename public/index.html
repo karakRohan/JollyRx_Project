@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>JollyRx | B2B Pharma Network</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <header><a class="logo">JOLLY<span>RX</span></a>
+        <nav><a href="#catalog">Capabilities</a><a href="#process">How it works</a><a
+                href="#privacy">Confidentiality</a></nav><a class="navlink" href="#catalog">Explore network ↗</a>
+    </header>
+    <main>
+        <section class="hero"><small>● PRIVATE MANUFACTURING NETWORK</small>
+            <h1>Find the right<br><span>manufacturing</span> partner.</h1>
+            <p>A smarter way to source pharmaceutical contract manufacturing. Explore capabilities while partner
+                identities remain protected.</p><a class="button" href="#catalog">Explore capabilities →</a>
+            <div class="hero-art"><b>RX</b><i></i><em></em><small>MASKED NETWORK · 03 NODES</small></div>
+            <div class="tagline">✦ Confidential by design · Built for B2B procurement</div>
+        </section>
+        <section class="stats">
+            <div><b>01</b><span>Protected partner identity</span></div>
+            <div><b>02</b><span>Capability-led discovery</span></div>
+            <div><b>03</b><span>Direct RFQ routing</span></div>
+            <div><b>100%</b><span>Fictional demo dataset</span></div>
+        </section>
+        <section id="catalog"><small class="kicker">THE MANUFACTURING NETWORK</small>
+            <div class="sectionhead">
+                <div>
+                    <h2>Explore capabilities<span>.</span></h2>
+                    <p>Discover formulations by molecule, dosage form and manufacturing standards.</p>
+                </div><b id="count">03 <small>MASKED NODES</small></b>
+            </div>
+            <div class="filters"><input id="search" placeholder="Search molecule or node ID…"><select id="dosage">
+                    <option value="">All dosage forms</option>
+                    <option>Tablets</option>
+                    <option>Capsules</option>
+                    <option>Injectables</option>
+                </select><select id="cert">
+                    <option value="">All certifications</option>
+                    <option>WHO-GMP</option>
+                    <option>Schedule M</option>
+                </select></div>
+            <div id="cards">Loading capabilities…</div>
+            <p class="privacy">✳ Partner identities are masked. Detailed manufacturing information is shared only
+                through an approved qualification process.</p>
+        </section>
+        <section id="process" class="process"><small class="kicker">A CLEARER WAY TO SOURCE</small>
+            <h2>From discovery to<br><span>direct conversation.</span></h2>
+            <div class="steps">
+                <article><b>01</b>
+                    <h3>Explore</h3>
+                    <p>Review public capability profiles without exposing confidential partner information.</p>
+                </article>
+                <article><b>02</b>
+                    <h3>Request a quote</h3>
+                    <p>Share your business details and target quantity through an RFQ form.</p>
+                </article>
+                <article><b>03</b>
+                    <h3>Get connected</h3>
+                    <p>Your enquiry is routed to the private operations vault against the selected masked node.</p>
+                </article>
+            </div>
+        </section>
+        <section id="privacy" class="privacybox">
+            <div class="symbol">◈</div>
+            <div><small class="kicker">CONFIDENTIALITY FIRST</small>
+                <h2>Partner identity stays<br><span>behind the vault.</span></h2>
+                <p>Public catalog records contain only approved, non-identifying capability data. Private plant identity
+                    and licence information are stored separately in the internal vault.</p>
+            </div>
+            <aside><b>PRIVATE<small>Plant identity</small></b><b>MASKED<small>Public node
+                        ID</small></b><b>ROUTED<small>Buyer enquiries</small></b></aside>
+        </section>
+    </main>
+    <footer><a class="logo">JOLLY<span>RX</span></a><span>© 2026 JollyRx Prototype · Fictional demonstration data</span>
+    </footer>
+    <div id="modal" class="backdrop">
+        <section class="dialog"><button id="close" class="close">×</button><small class="kicker">PRIVATE BUYER
+                ENQUIRY</small>
+            <h2>Request a quote<span>.</span></h2>
+            <p>Submit buyer details for this masked manufacturing node.</p><b id="selected" class="node"></b>
+            <form id="rfq"><input id="nodeId" type="hidden"><label>Buyer / Company name<input id="buyer" required
+                        minlength="2" maxlength="100"></label><label>Business email<input id="email" type="email"
+                        required></label><label>Target quantity<input id="quantity" type="number" min="1"
+                        max="100000000" step="1" required></label><label>Additional requirements (optional)<textarea
+                        id="notes" maxlength="1000" rows="3"></textarea></label><button class="button"
+                    type="submit">Submit RFQ →</button>
+                <p id="status" role="status"></p>
+            </form>
+        </section>
+    </div>
+    <script src="/app.js" defer></script>
+</body>
+
+</html>

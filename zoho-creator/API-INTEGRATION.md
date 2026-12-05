@@ -1,0 +1,4 @@
+# Zoho Creator API integration
+The backend uses Creator API v2.1: `POST https://www.zohoapis.in/creator/v2.1/data/{owner}/{app_link_name}/form/RFQ_Inquiries`. It refreshes OAuth tokens server-side. Create a server-based OAuth client, generate a refresh token with minimum Creator permissions, and set `ZOHO_CLIENT_ID`, `ZOHO_CLIENT_SECRET`, `ZOHO_REFRESH_TOKEN`, `ZOHO_CREATOR_OWNER` and the correct regional domains in environment variables. Verify the app/form link names and API scopes in your tenant. Never expose secrets in browser code or commit `.env`. Set `INTEGRATION_MODE=zoho` only after the form exists and credentials are configured.
+
+Example record fields sent: `Buyer_Name`, `Buyer_Email`, `Target_Quantity`, `Node_ID`, `Molecule`, `Dosage_Form`, `Buyer_Notes`, `Inquiry_Status`, `Source`.

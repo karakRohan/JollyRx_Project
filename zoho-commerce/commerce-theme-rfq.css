@@ -1,0 +1,3 @@
+/* Adapt selectors after inspecting your Commerce theme DOM. */
+.z-product-price,.product-price,[data-zs-product-price],.z-add-to-cart,.add-to-cart,[data-zs-add-to-cart],button[name="add-to-cart"]{display:none!important}
+.jrx-quote{border:0;border-radius:7px;padding:12px 18px;background:linear-gradient(100deg,#168fda,#7655d8);color:#fff;font-weight:700;cursor:pointer}
